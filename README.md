@@ -13,13 +13,6 @@
 
 ## 2. Thành viên nhóm
 
-| Họ tên              | MSSV      | Vai trò/Nhiệm vụ chính                                                 |
-|---------------------|-----------|------------------------------------------------------------------------|
-| Chu Thành Tân | 23010165  | Project Lead, Architecture, Firebase Integration, Authentication, UI/UX Design, Market Page, Charts, News Integration |
-| Nguyễn Duy Bảo | 23017133   | Báo cáo, Slide |
-| GVHD: Nguyễn Văn Cường  | | Hướng dẫn, phản biện |
-
----
 
 ## 3. Công nghệ sử dụng
 
